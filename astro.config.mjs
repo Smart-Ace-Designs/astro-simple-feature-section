@@ -21,8 +21,8 @@ export default defineConfig({
   },
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Outfit",
+      provider: fontProviders.google(),
       cssVariable: "--font-outfit",
       weights: [300, 400, 600],
       styles: ["normal"],
